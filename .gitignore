@@ -3,3 +3,6 @@ cleaned_enrolled_data_FINAL_VERIFIED.csv
 .DS_Store
 FINAL_cleaned_dataset_ready_for_modeling.csv
 model_ready_student_data.csv
+*.csv
+.sixth/
+"\""
